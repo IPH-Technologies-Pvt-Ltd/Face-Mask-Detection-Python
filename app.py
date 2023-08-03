@@ -11,6 +11,8 @@ import cv2
 # from converter import convert_video
 from detect_mask_video import video
 
+import utils.transport
+import utils.session
 def opendb():
     engine = create_engine('sqlite:///db.sqlite3') # connect
     Session =  sessionmaker(bind=engine)
